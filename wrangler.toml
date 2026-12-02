@@ -4,7 +4,7 @@ compatibility_date = "2026-12-02"
 
 [[kv_namespaces]]
 binding = "PEEY_KV"
-id = "REPLACE_WITH_YOUR_CLOUDFLARE_KV_NAMESPACE_ID"
+id = "b346d54d2e9d4f3caa7cf02c1cfa4a35"
 
 [vars]
 PEEY_CONTRACT = "0:db84f86faa43830814251bb0c4a7590d5dde691643d6a9c70ed7f9c1cda61c65"
