@@ -1,0 +1,12 @@
+name = "peey-telegram-bot"
+main = "src/index.js"
+compatibility_date = "2026-12-02"
+
+[[kv_namespaces]]
+binding = "PEEY_KV"
+id = "REPLACE_WITH_YOUR_CLOUDFLARE_KV_NAMESPACE_ID"
+
+[vars]
+PEEY_CONTRACT = "0:db84f86faa43830814251bb0c4a7590d5dde691643d6a9c70ed7f9c1cda61c65"
+CHANNEL_URL = "https://t.me/PeeyCoinOfficial"
+GROUP_URL = "https://t.me/Peeycoincommunity"
